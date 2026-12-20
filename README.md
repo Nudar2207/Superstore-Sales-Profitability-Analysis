@@ -84,29 +84,14 @@ Based on the dataset analysis:
 
 ## Project Files
 
-The project is organised into the following structure:
+The repository contains:
 
-```text
-Superstore-Sales-Profitability-Analysis/
-|
-|-- Python/
-|   |-- Sales_Analysis.ipynb
-|
-|-- SQL/
-|   |-- sales_analysis.sql
-|
-|-- PowerBI/
-|   |-- Superstore_Sales_Profitability_Dashboard.pbix
-|
-|-- Dataset/
-|   |-- Sample - Superstore.csv
-|
-|-- Screenshots/
-|
-|-- Documentation/
-|
-|-- README.md
-```
+- `Sales_Analysis.ipynb` – Python data analysis notebook
+- `sales_analysis.sql` – SQL analytical queries
+- `Sample - Superstore.csv` – Original dataset
+- `Superstore_Sales_Profitability_Dashboard.pbix` – Power BI report
+- `README.md` – Project documentation
+- `Documentation/` – Project report and dashboard screenshots
 
 ## Conclusion
 
