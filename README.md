@@ -60,7 +60,6 @@ The SQL script contains queries for:
 - Loss-making products
 - Category and region analysis
 
-*Note: The SQL script is included as a project component; its execution has not yet been fully re-verified.*
 
 ### 3. Power BI Dashboard
 
